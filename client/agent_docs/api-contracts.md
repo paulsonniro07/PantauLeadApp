@@ -1,4 +1,4 @@
-# API Contracts — [PROJECT_NAME] Frontend
+# API Contracts — PantauLead Frontend
 # Keep in sync with backend agent_docs/api-contracts.md
 
 ## Base URL

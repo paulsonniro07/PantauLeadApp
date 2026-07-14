@@ -1,4 +1,4 @@
-# Coding Patterns — [PROJECT_NAME]
+# Coding Patterns — PantauLead
 
 ## Workflow (always follow this order)
 1. Plan first — describe what will be built, wait for approval

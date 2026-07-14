@@ -1,4 +1,4 @@
-# Docker Setup — [PROJECT_NAME]
+# Docker Setup — PantauLead
 # Update when env vars or services change
 
 ## Environment Variables

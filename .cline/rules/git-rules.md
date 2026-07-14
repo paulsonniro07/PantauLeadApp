@@ -1,4 +1,4 @@
-# Git Rules — [PROJECT_NAME]
+# Git Rules — PantauLead
 
 ## Branch Always
 - git checkout -b feat/description before any work

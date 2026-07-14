@@ -1,4 +1,4 @@
-# Coding Style — [PROJECT_NAME]
+# Coding Style — PantauLead
 # Exact patterns Claude follows when writing backend code
 
 ## C# Rules

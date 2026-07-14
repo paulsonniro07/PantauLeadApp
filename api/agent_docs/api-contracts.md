@@ -1,4 +1,4 @@
-# API Contracts — [PROJECT_NAME]
+# API Contracts — PantauLead
 # Update when endpoints are added or changed
 
 ## Base URL

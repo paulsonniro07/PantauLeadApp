@@ -1,4 +1,4 @@
-# Component Patterns — [PROJECT_NAME] Frontend
+# Component Patterns — PantauLead Frontend
 # Exact patterns Claude follows for all UI components
 
 ## Own Component Library (src/components/ui/)

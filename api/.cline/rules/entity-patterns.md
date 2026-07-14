@@ -1,4 +1,4 @@
-# Entity Patterns — [PROJECT_NAME] API
+# Entity Patterns — PantauLead API
 
 ## BaseEntity (every entity extends this)
 ```csharp

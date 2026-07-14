@@ -1,4 +1,4 @@
-# State Management — [PROJECT_NAME] Frontend
+# State Management — PantauLead Frontend
 
 ## Auth State (AuthContext)
 

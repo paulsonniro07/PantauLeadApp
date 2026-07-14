@@ -1,4 +1,4 @@
-# Database Schema — [PROJECT_NAME]
+# Database Schema — PantauLead
 # Engine: PostgreSQL | ORM: EF Core | Update when entities change
 
 ## Connection

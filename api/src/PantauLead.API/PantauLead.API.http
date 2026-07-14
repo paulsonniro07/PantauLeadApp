@@ -1,0 +1,6 @@
+@PantauLead.API_HostAddress = http://localhost:5191
+
+GET {{PantauLead.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

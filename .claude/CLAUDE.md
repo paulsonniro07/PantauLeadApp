@@ -1,6 +1,6 @@
-# [PROJECT_NAME]
+# PantauLead
 # Monorepo: ASP.NET Core 10 API + React/TypeScript Frontend
-# Replace [PROJECT_NAME] everywhere → VS Code Ctrl+Shift+H
+# Replace PantauLead everywhere → VS Code Ctrl+Shift+H
 
 ## Stack
 - API: .NET 10, ASP.NET Core, PostgreSQL, EF Core, JWT, Swagger
@@ -9,7 +9,7 @@
 
 ## Commands
 - Run all:      docker-compose up --build
-- API only:     cd api && dotnet run --project src/[PROJECT_NAME].API
+- API only:     cd api && dotnet run --project src/PantauLead.API
 - Client only:  cd client && npm run dev
 - Migration:    cd api && ./migrate.sh [MigrationName]
 - Swagger:      http://localhost:8080/swagger (dev only)

@@ -1,4 +1,4 @@
-# C# Style Rules — [PROJECT_NAME] API
+# C# Style Rules — PantauLead API
 
 ## General
 - All public methods async, return Task<T>

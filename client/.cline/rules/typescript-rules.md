@@ -1,4 +1,4 @@
-# TypeScript Rules — [PROJECT_NAME] Client
+# TypeScript Rules — PantauLead Client
 
 ## Strict Rules
 - No any — ever

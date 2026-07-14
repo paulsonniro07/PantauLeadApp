@@ -1,4 +1,4 @@
-# UX/UI Guide — [PROJECT_NAME]
+# UX/UI Guide — PantauLead
 # Standards Claude follows for all UI decisions
 
 ## Color System (Tailwind tokens — no magic hex codes)

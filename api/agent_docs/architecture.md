@@ -1,4 +1,4 @@
-# Architecture — [PROJECT_NAME]
+# Architecture — PantauLead
 # Update this when architecture decisions change
 
 ## Project Type

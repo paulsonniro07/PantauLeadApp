@@ -30,3 +30,9 @@ Thumbs.db
 .cline/local.md
 api/.cline/local.md
 client/.cline/local.md
+
+# Temp files
+test_rag_body.json
+client_temp/
+temp/
+api/migrations/README.md

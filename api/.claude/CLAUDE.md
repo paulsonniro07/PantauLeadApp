@@ -1,4 +1,4 @@
-# [PROJECT_NAME] API
+# PantauLead API
 # .NET 10 | PostgreSQL | Clean Architecture | JWT | Swagger
 
 ## What this does
@@ -6,10 +6,10 @@
 
 ## Architecture
 Clean Architecture — 4 projects:
-- [PROJECT_NAME].Domain         → Entities, Enums (no dependencies)
-- [PROJECT_NAME].Application    → DTOs, Interfaces, Services/Handlers
-- [PROJECT_NAME].Infrastructure → EF Core, Repositories, Identity
-- [PROJECT_NAME].API            → Controllers, Middleware, Program.cs
+- PantauLead.Domain         → Entities, Enums (no dependencies)
+- PantauLead.Application    → DTOs, Interfaces, Services/Handlers
+- PantauLead.Infrastructure → EF Core, Repositories, Identity
+- PantauLead.API            → Controllers, Middleware, Program.cs
 
 Rules:
 - Controllers call Application only — never Infrastructure directly
@@ -50,7 +50,7 @@ GET    /api/auth/me                  → current user
 
 ## Commands
 - Build:       dotnet build
-- Run:         dotnet run --project src/[PROJECT_NAME].API
+- Run:         dotnet run --project src/PantauLead.API
 - Migration:   ./migrate.sh [MigrationName]
 
 ## Reference Docs

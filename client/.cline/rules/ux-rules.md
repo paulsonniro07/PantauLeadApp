@@ -1,4 +1,4 @@
-# UX Rules — [PROJECT_NAME] Client
+# UX Rules — PantauLead Client
 
 ## Color System (Tailwind tokens only — no hex codes)
 

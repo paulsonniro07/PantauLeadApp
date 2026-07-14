@@ -1,8 +1,8 @@
-# Architecture Rules — [PROJECT_NAME]
+# Architecture Rules — PantauLead
 
 ## Project Structure
 ```
-[PROJECT_NAME]/
+PantauLead/
 ├── api/        ← ASP.NET Core API (Clean Architecture)
 ├── client/     ← React 18 + TypeScript frontend
 ├── .clinerules ← Cline reads this automatically

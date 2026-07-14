@@ -1,4 +1,4 @@
-# [PROJECT_NAME] API — Cline Rules
+# PantauLead API — Cline Rules
 # .NET 10 | PostgreSQL | Clean Architecture | JWT | Swagger
 
 ## What this does
@@ -10,7 +10,7 @@
 
 ## Commands
 - Build:     dotnet build
-- Run:       dotnet run --project src/[PROJECT_NAME].API
+- Run:       dotnet run --project src/PantauLead.API
 - Migration: ./migrate.sh [MigrationName]  ← ASK before running
 - Swagger:   http://localhost:8080/swagger (dev only)
 

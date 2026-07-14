@@ -1,4 +1,4 @@
-# Component Rules — [PROJECT_NAME] Client
+# Component Rules — PantauLead Client
 
 ## Own Component Library (src/components/ui/)
 Use ONLY these — no external library:

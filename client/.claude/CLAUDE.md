@@ -1,4 +1,4 @@
-# [PROJECT_NAME] Client
+# PantauLead Client
 # React 18 + TypeScript + Tailwind CSS + Vite
 
 ## What this does

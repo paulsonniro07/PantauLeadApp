@@ -1,6 +1,6 @@
 services:
   db:
-    image: postgres:16-alpine
+    image: pgvector/pgvector:pg16
     environment:
       POSTGRES_DB: ${DB_NAME}
       POSTGRES_USER: ${DB_USER}
@@ -19,6 +19,9 @@ services:
     build:
       context: ./api
       dockerfile: Dockerfile.api
+    dns:
+      - 8.8.8.8
+      - 1.1.1.1
     environment:
       ASPNETCORE_ENVIRONMENT: ${ASPNETCORE_ENVIRONMENT}
       ASPNETCORE_URLS: http://+:8080
@@ -31,6 +34,11 @@ services:
       BootstrapAdmin__Password: ${BOOTSTRAP_ADMIN_PASSWORD}
       BootstrapAdmin__FirstName: ${BOOTSTRAP_ADMIN_FIRSTNAME}
       BootstrapAdmin__LastName: ${BOOTSTRAP_ADMIN_LASTNAME}
+      SEED_DATA: ${SEED_DATA}
+      HuggingFace__EmbeddingEndpoint: ${HUGGINGFACE_EMBEDDINGENDPOINT}
+      HuggingFace__ApiKey: ${HUGGINGFACE_APIKEY}
+      DeepSeek__ApiKey: ${DEEPSEEK_APIKEY}
+      DeepSeek__Model: ${DEEPSEEK_MODEL}
     ports:
       - "${API_PORT}:8080"
     depends_on:

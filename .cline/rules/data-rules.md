@@ -1,4 +1,4 @@
-# Data Rules — [PROJECT_NAME]
+# Data Rules — PantauLead
 
 ## Soft Delete (mandatory)
 - NEVER use SQL DELETE or EF Core .Remove()

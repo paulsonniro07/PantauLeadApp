@@ -1,10 +1,10 @@
-# Clean Architecture Rules — [PROJECT_NAME] API
+# Clean Architecture Rules — PantauLead API
 
 ## 4 Projects
-- [PROJECT_NAME].Domain         → Entities, Enums (zero dependencies)
-- [PROJECT_NAME].Application    → DTOs, Interfaces, CQRS Handlers
-- [PROJECT_NAME].Infrastructure → EF Core, Repositories, Identity
-- [PROJECT_NAME].API            → Controllers, Middleware, Program.cs
+- PantauLead.Domain         → Entities, Enums (zero dependencies)
+- PantauLead.Application    → DTOs, Interfaces, CQRS Handlers
+- PantauLead.Infrastructure → EF Core, Repositories, Identity
+- PantauLead.API            → Controllers, Middleware, Program.cs
 
 ## Dependency Rules (never break)
 - Domain: NO references to any other layer
